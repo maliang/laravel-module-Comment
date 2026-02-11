@@ -1,0 +1,24 @@
+{
+    "name": "Comment",
+    "alias": "comment",
+    "description": "评论模块，为其他模块提供通用评论功能",
+    "keywords": ["comment", "reply", "like"],
+    "version": "1.0.0",
+    "type": "core",
+    "priority": 0,
+    "source": "core",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\Comment\\Providers\\CommentServiceProvider",
+        "Modules\\Comment\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}
